@@ -1,0 +1,550 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+.form-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.formulario {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.formulario__grupo {
+    position: relative;
+}
+
+.formulario__label {
+    display: block;
+    font-weight: 700;
+    padding: 10px;
+    cursor: pointer;
+    color: #333;
+}
+
+.formulario__grupo-input {
+    position: relative;
+}
+
+.formulario__input {
+    width: 100%;
+    background: #fff;
+    border: 3px solid transparent;
+    border-radius: 5px;
+    height: 45px;
+    line-height: 45px;
+    padding: 0 40px 0 10px;
+    transition: .3s ease all;
+}
+
+.formulario__input:focus {
+    border: 3px solid #ff9000;
+    outline: none;
+    box-shadow: 3px 0px 30px rgba(163,163,163, 0.4);
+}
+
+.formulario__input-error {
+    font-size: 12px;
+    margin-bottom: 0;
+    display: none;
+    color: #e74c3c;
+}
+
+.formulario__input-error-activo {
+    display: block;
+}
+
+.formulario__validacion-estado {
+    position: absolute;
+    right: 10px;
+    top: 15px;
+    z-index: 100;
+    font-size: 16px;
+    opacity: 0;
+}
+
+.formulario__checkbox {
+    margin-right: 10px;
+}
+
+.formulario__mensaje {
+    height: 45px;
+    line-height: 45px;
+    background: #e74c3c;
+    padding: 0 15px;
+    border-radius: 5px;
+    display: none;
+}
+
+.formulario__mensaje-activo {
+    display: block;
+}
+
+.formulario__mensaje p {
+    margin: 0;
+    color: white;
+}
+
+.formulario__mensaje-exito {
+    font-size: 14px;
+    color: #2ecc71;
+    display: none;
+}
+
+.formulario__mensaje-exito-activo {
+    display: block;
+}
+
+.formulario__grupo-btn-enviar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.formulario__grupo-correcto .formulario__validacion-estado {
+    color: #2ecc71;
+    opacity: 1;
+}
+
+.formulario__grupo-incorrecto .formulario__label {
+    color: #e74c3c;
+}
+
+.formulario__grupo-incorrecto .formulario__validacion-estado {
+    color: #e74c3c;
+    opacity: 1;
+}
+
+.formulario__grupo-incorrecto .formulario__input {
+    border: 3px solid #e74c3c;
+}
+
+.formulario__grupo-incorrecto .formulario__input-error {
+    display: block;
+}
+
+.login-links {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.login-links a {
+    color: #ff9000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.login-links a:hover {
+    color: #e67e00;
+    text-decoration: underline;
+}
+
+.forgot-password {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.register-link {
+    font-weight: bold;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    min-height: 70vh;
+    position: relative;
+}
+
+.menu {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.logo{
+    font-size: 25px;
+    color: #ff9000;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.menu .navbar ul li{
+    position: relative;
+    float: left;
+}
+
+.menu .navbar ul li a{
+    font-size: 18px;
+    padding: 20px;
+    font-weight: 800;
+    color: #1d1d1da6;
+    display: block;
+}
+
+.menu .navbar ul li a:hover{
+    color: #000000;
+}
+
+#menu{
+    display: none;
+}
+
+.menu-icono{
+    width: 100px;
+
+}
+
+.menu label{
+    cursor: pointer;
+    display: none;
+}
+
+.submenu{
+    position: relative;
+}
+
+.submenu #carrito{
+    display: none;
+}
+
+.submenu:hover #carrito{
+    display: block;
+    position: absolute;
+    right: 0;
+    backdrop-filter: blur(10px);
+    top: 100%;
+    z-index: 1;
+    background-color: #77777797;
+    padding: 20px;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0,0.2);
+}
+
+table {
+    width: 100%;
+}
+
+th,td {
+    color: #ffffff;
+}
+
+.borrar{
+    background-color: #ff9000;
+    border-radius: 50%;
+    padding: 5px 10px;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 800;
+}
+
+.header-content{
+    display: flex;
+    align-items: center;
+}
+
+.header-txt{
+    width: 50%;
+    margin-right: 50px;
+}
+
+.header-txt h1{
+    font-size: 55px;
+    line-height: 65px;
+    color: #1d1d18;
+    margin-bottom: 35px;
+}
+
+.header-txt p{
+    font-size: 16px;
+    color: #5e5e5e;
+    margin-bottom: 45px;
+}
+
+.header-txt span{
+    color: #ffae00;
+}
+
+.btn-1{
+    display: inline-block;
+    padding: 13px 45px;
+    border-radius: 25px;
+    background-color: #ff9000;
+    font-size: 16px;
+    color: #ffffff;
+    text-transform: capitalize;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.btn-1:hover{
+    background-color: #ef8700;
+}
+
+.header-img{
+    width: 50%;
+    text-align: right;
+}
+
+.header-img img{
+    width: 500px;
+}
+
+.Perfumes-conteiner h2{
+    padding: 0 0 50px 0;
+    text-align: center;
+}
+
+.Perfumes-conteiner p {
+    padding: 0 0 50px 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+.box-ccontent{
+    margin-top: 55px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit ,minmax(250px,1fr));
+    gap: 20px;
+}
+
+.box{
+    border-top: 2px solid #ff9000;
+    padding: 20px;
+    border-radius: 15px;
+    z-index: 1000;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    display: none;
+}
+
+.box:nth-child(1),
+.box:nth-child(2),
+.box:nth-child(3),
+.box:nth-child(4){
+    display: inline-block;
+}
+
+.box img{
+    width: 120px;
+}
+
+.perfum-txt h3{
+    font-size: 20px;
+    color: #1d1d18;
+    margin-bottom: 10px;
+}
+
+.perfum-txt p{
+    margin-bottom: 25px;
+}
+
+.precio{
+    font-size: 15px;
+    color: #ff9000;
+}
+
+.btn-2{
+    background-color: #ff9000;
+    margin-top: 50px;
+    display: inline-block;
+    padding: 13px 35px;
+    border-radius: 25px;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-2:hover{
+    background-color: #ef8700;
+}
+
+.btn-3{
+    display: inline-block;
+    padding: 5px 25px;
+    background-color: #ff9000;
+    color: #ffffff;
+    border-radius: 10px;
+}
+
+.btn-3:hover{
+    background-color: #ef8700;
+}
+
+.app{
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+}
+
+.app-txt{
+    width: 50%;
+}
+
+.descarga{
+    display: flex;
+}
+
+.descarga img{
+    width: 150px;
+}
+
+.footer{
+    padding: 50px 0;
+    background-color: #ff9000;
+}
+
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+}
+
+.link h3{
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ffffff;
+} 
+
+.link a{
+    color: #ffffff;
+    font-size: 16px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+@media (max-width:991px){
+    .menu{
+        padding: 20px;
+    }
+
+    .menu label {
+        display: initial;
+    }
+
+    .menu .navbar{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #ff9000;
+        display: none;
+    }
+
+    .menu .navbar ul li{
+        width: 100%;
+    }
+
+    .menu .navbar ul li a:hover{
+        color: #ffffff;
+    }
+
+    .logo{
+        display: none;
+    }
+
+    #menu:checked ~ .navbar{
+        display: initial;
+    }
+
+    .submenu:hover #carrito{
+        width: 100%;
+    }
+    
+    .bg{
+        display: none;
+    }
+
+    .header-content{
+        padding: 100px 30px 30px 30px ;
+        flex-direction: column;
+    }
+
+    .header-txt{
+        text-align: center;
+        width: 100%;
+        margin: 0 0 25PX 0;
+    }
+
+    .header-txt h1{
+        font-size: 45px;
+        line-height: 55px;
+        margin-bottom: 20px;
+    }
+    .header-txt p{
+        margin-bottom: 20px;
+    }
+
+    .header-img{
+        width: 100%;
+        text-align: center;
+    }
+    .header-img img{
+        width: 300px;
+    }
+
+    .Perfumes-conteiner h2{
+        padding: 30px;
+        
+    }
+
+    .Perfumes-conteiner p {
+        padding: 30px;
+        
+    }
+
+    .box-ccontent{
+        margin-top: 25px;
+    }
+
+    .app{
+        flex-direction: column;
+        padding: 30px;
+    }
+
+    .app-txt{
+        width: 100%;
+        text-align: center;
+    }
+
+    .descarga{
+        flex-direction: column;
+        align-items: center;   
+    }
+
+    .footer {
+        padding: 30px;
+    }
+
+    .footer-content{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+
+}
